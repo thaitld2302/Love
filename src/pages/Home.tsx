@@ -67,15 +67,18 @@ const Home: React.FC = () => {
   };
 
   return (
-    <div className="container">
+    <div className="min-h-screen w-full flex flex-col justify-center items-center relative overflow-hidden px-6 py-6 bg-gradient-to-br from-pink-400 via-pink-300 to-pink-200 animate-[gradient-shift_12s_ease_infinite]" style={{ backgroundSize: '200% 200%' }}>
       <FallingHearts />
       {showConfetti && <Confetti />}
-      <button className="music-toggle" onClick={toggleMusic}>
+      <button 
+        className="fixed top-6 right-6 z-50 px-6 py-3 rounded-full font-semibold text-lg bg-white/90 backdrop-blur-sm shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 text-pink-600"
+        onClick={toggleMusic}
+      >
         {musicOn ? "🔊 Tắt nhạc" : "🎵 Bật nhạc"}
       </button>
       <div id="youtube-player"></div>
       {accepted ? (
-        <h1 className="love-text">💖 Thái yêu Phi nhắmmm :33 💖</h1>
+        <h1 className="text-4xl md:text-6xl font-bold text-pink-800 text-center animate-pulse">💖 Thái yêu Phi nhắmmm :33 💖</h1>
       ) : (
         <ValentineCard onYes={handleYes} />
       )}

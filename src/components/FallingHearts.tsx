@@ -23,21 +23,23 @@ const FallingHearts: React.FC = () => {
   }, []);
 
   return (
-    <div className="hearts" aria-hidden="true">
+    <div className="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
       {hearts.map((heart) => (
         <span
           key={heart.id}
-          className="heart"
+          className="absolute text-pink-300 animate-[fall_linear_infinite]"
           style={{
             left: `${heart.left}%`,
             width: `${heart.size}px`,
             height: `${heart.size}px`,
+            fontSize: `${heart.size}px`,
             animationDuration: `${heart.duration}s`,
             animationDelay: `${heart.delay}s`,
             opacity: heart.opacity,
-            
           }}
-        />
+        >
+          💗
+        </span>
       ))}
     </div>
   );

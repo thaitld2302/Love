@@ -49,9 +49,8 @@ body {
 .card {
   background: linear-gradient(160deg, rgba(255,255,255,0.95), rgba(255,228,235,0.85));
   backdrop-filter: blur(10px);
-  padding: 40px;
-  margin-left: 100px;
-
+  padding: 400px;
+  margin: 0 600px;
   border-radius: 20px;
   text-align: center;
   box-shadow: 0 18px 45px rgba(255, 77, 109, 0.25);

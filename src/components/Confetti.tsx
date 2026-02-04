@@ -25,11 +25,11 @@ const Confetti: React.FC = () => {
   }, []);
 
   return (
-    <div className="confetti" aria-hidden="true">
+    <div className="fixed inset-0 pointer-events-none overflow-hidden z-[100]" aria-hidden="true">
       {pieces.map((piece) => (
         <span
           key={piece.id}
-          className="confetti-piece"
+          className="absolute rounded-sm animate-[fall_linear_forwards]"
           style={{
             left: `${piece.left}%`,
             width: `${piece.size}px`,
