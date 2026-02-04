@@ -78,7 +78,7 @@ const Home: React.FC = () => {
       </button>
       <div id="youtube-player"></div>
       {accepted ? (
-        <h1 className="text-4xl md:text-6xl font-bold text-pink-800 text-center animate-pulse">💖 Thái yêu Phi nhắmmm :33, mai gawjpppppp  💖</h1>
+        <h1 className="text-4xl md:text-6xl font-bold text-pink-800 text-center animate-pulse">💖 Thái yêu Phi nhắmmm :33, mai gặppppp💖</h1>
       ) : (
         <ValentineCard onYes={handleYes} />
       )}
